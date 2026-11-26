@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Nando 👋
+# Hi, I'm Do 👋
 
-I build AI and machine-learning projects, with a focus on RAG systems and practical applications.
+I build AI and machine-learning projects, with a focus on Inference.
 
 [GitHub](https://github.com/nando0307)
 
